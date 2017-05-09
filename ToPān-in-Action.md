@@ -6,7 +6,7 @@ _ _ _ _ _
 
 _ _ _ _ _
 
-#### ToPān Workshop at University of Iowa
+#### ToPān Workshop at the University of Iowa
 
 I am looking forward to talking about ToPān and Topic Modelling at this workshop at the University of Iowa. I'm thrilled to know that it was fully booked within two days of advertisement:
 
@@ -36,7 +36,7 @@ _ _ _ _ _
 
 #### Version 0.3: Romulus
 
-Just before the workshop in Split, I finished my work on version 0.3. I named it [Romulus](https://zenodo.org/record/556708#.WRGT8rF7ElI), because it was released on April 21 and hopefully is also a foundation for further improvement. You can cite it like this:
+Just before the workshop in Split, I finished my work on version 0.3. I named it [Romulus](https://zenodo.org/record/556708#.WRGT8rF7ElI), because it was released on April 21 and hopefully it is also a foundation for further improvement. You can cite it like this:
 
 Thomas Köntges. (2017). ThomasK81/ToPan: Romulus. Zenodo. http://doi.org/10.5281/zenodo.556708
 
@@ -48,9 +48,9 @@ _ _ _ _ _
 
 #### Visit to Mount Allison University, Canada & Visualisations with Tableau Public
 
-I gave a talk at Mount Allison University. I think the talk, [A NEEDLE IN THE HAYSTACK: FINDING THE INTERESTING BITS IN 30 MILLION WORDS OF LATIN](https://drive.google.com/file/d/0BzNW0LZy0RUOODFXbFZqRGV6S2M/view?usp=sharing), did a good job in summarising the advantages and opportunities offered by Topic Modeling and ToPān.
+I gave a talk at Mount Allison University titled [A NEEDLE IN THE HAYSTACK: FINDING THE INTERESTING BITS IN 30 MILLION WORDS OF LATIN](https://drive.google.com/file/d/0BzNW0LZy0RUOODFXbFZqRGV6S2M/view?usp=sharing). I think the talk serves well as summary of the advantages and opportunities offered by Topic Modeling and ToPān.
 
-Instead of using my go-to R-libraries for visualisations, I decided to use other open tools to prove that really anyone can use topic modelling results to communicate research findings. Unfortunately, my topic-document matrix was too big for GoogleFusion or any traditional spreadsheet GUIs. And so, I started to experiment with [Tableau Public](https://public.tableau.com/profile/thomas.koentges#!/), which has no problem generating a bunch of generic visualisations from large tables. Here some examples:
+Instead of using my go-to R-libraries for visualisations, I decided to use other open tools to prove that really anyone can use topic-modelling results to communicate research findings. Unfortunately, my topic-document matrix was too big for GoogleFusion or any traditional spreadsheet GUIs. And so, I started to experiment with [Tableau Public](https://public.tableau.com/profile/thomas.koentges#!/), which has no problem generating a bunch of generic visualisations from large tables. Here are some examples:
 
 It is very obvious for Latin scholars that although Livy and Virgil write about similar topics they use different vocabulary.
 
@@ -60,7 +60,7 @@ This trend is observable throughout all Latin historical and poetic works.
 
 ![Comparison History vs. Epic](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOMTgwaVVkZTJJT2M)
 
-While this is certainly not surprising for scholars, the interesting fact is that the machine did not need training in Latin literature or any prior annotations to come to detect this difference. That said, while we can use our knowledge of well-known text to evaluate computational results, once evaluated the same results become interesting for less-well-studied text, e.g the Latin panegyrics.
+While this is certainly not surprising for scholars, the interesting fact is that the machine did not need training in Latin literature or any prior annotations to detect this difference. That said, while we can use our knowledge of well-known texts to evaluate computational results, once evaluated the same results become interesting for less-well-studied texts, e.g the Latin panegyrics.
 
 ![Comparison History vs. Panegyric](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOVE5wVHdZRTZMUGc)
 
