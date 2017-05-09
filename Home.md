@@ -1,1 +1,1 @@
-Welcome to the ToPan wiki!
+Welcome to the ToPan wiki! If you want to be up-to-date have a look [here](https://github.com/ThomasK81/ToPan/wiki/ToPān-in-Action).
