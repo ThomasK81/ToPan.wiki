@@ -1,1 +1,1 @@
-Welcome to the ToPan wiki! If you want to be up-to-date have a look [here](https://github.com/ThomasK81/ToPan/wiki/ToPān-in-Action) if you want to install it, follow these [instructions](https://github.com/ThomasK81/ToPan/blob/master/README.md#installing-it).
+Welcome to the ToPan wiki! If you want to be up-to-date have a look [here](https://github.com/ThomasK81/ToPan/wiki/ToPān-in-Action); if you want to install it, follow these [instructions](https://github.com/ThomasK81/ToPan/blob/master/README.md#installing-it).
