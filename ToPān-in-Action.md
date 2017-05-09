@@ -24,7 +24,7 @@ The Classics department of the College of the Holy Cross has become a veritable 
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Charlie and Melody are able to model topics in scholia using to pan from <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> <a href="https://t.co/a5t1nkfHmc">pic.twitter.com/a5t1nkfHmc</a></p>&mdash; Neel Smith (@neelsmithhc) <a href="https://twitter.com/neelsmithhc/status/857668553692106752">April 27, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/HCMID">@hcmid</a> <a href="https://t.co/0S7ltC7YM3">https://t.co/0S7ltC7YM3</a> m Wauke using topic modeling from <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> to classify annotations to Homer <a href="https://t.co/8SguHE71Q6">pic.twitter.com/8SguHE71Q6</a></p>&mdash; Gregory Crane (@PhilologistGRC) <a href="https://twitter.com/PhilologistGRC/status/857339898319302657">April 26, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/HCMID">@hcmid</a> <a href="https://t.co/0S7ltC7YM3">https://t.co/0S7ltC7YM3</a> m Wauke using topic modelling from <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> to classify annotations to Homer <a href="https://t.co/8SguHE71Q6">pic.twitter.com/8SguHE71Q6</a></p>&mdash; Gregory Crane (@PhilologistGRC) <a href="https://twitter.com/PhilologistGRC/status/857339898319302657">April 26, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 _ _ _ _ _
 
@@ -48,11 +48,11 @@ _ _ _ _ _
 
 #### Visit to Mount Allison University, Canada & Visualisations with Tableau Public
 
-I gave a talk at Mount Allison University titled [A NEEDLE IN THE HAYSTACK: FINDING THE INTERESTING BITS IN 30 MILLION WORDS OF LATIN](https://drive.google.com/file/d/0BzNW0LZy0RUOODFXbFZqRGV6S2M/view?usp=sharing). I think the talk serves well as summary of the advantages and opportunities offered by Topic Modeling and ToPān.
+I gave a talk at Mount Allison University titled [A NEEDLE IN THE HAYSTACK: FINDING THE INTERESTING BITS IN 30 MILLION WORDS OF LATIN](https://drive.google.com/file/d/0BzNW0LZy0RUOODFXbFZqRGV6S2M/view?usp=sharing). I think the talk serves well as a summary of the advantages and opportunities offered by topic modelling and ToPān.
 
-Instead of using my go-to R-libraries for visualisations, I decided to use other open tools to prove that really anyone can use topic-modelling results to communicate research findings. Unfortunately, my topic-document matrix was too big for GoogleFusion or any traditional spreadsheet GUIs. And so, I started to experiment with [Tableau Public](https://public.tableau.com/profile/thomas.koentges#!/), which has no problem generating a bunch of generic visualisations from large tables. Here are some examples:
+Instead of using my go-to R-libraries for visualisations, I decided to use other open tools to prove that really anyone can use topic-modelling results to communicate research findings. Unfortunately, my topic-document matrix was too big for GoogleFusion or any traditional spreadsheet GUIs. So instead I started to experiment with [Tableau Public](https://public.tableau.com/profile/thomas.koentges#!/), which has no problem generating a bunch of generic visualisations from large tables. Here are some examples:
 
-It is very obvious for Latin scholars that although Livy and Virgil write about similar topics they use different vocabulary.
+It is very obvious for Latin scholars that although Livy and Virgil wrote about similar topics, they used different vocabulary.
 
 ![Comparison Livy vs. Virgil](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOUkxOSEVRSUd1VUU)
 
@@ -60,7 +60,7 @@ This trend is observable throughout all Latin historical and poetic works.
 
 ![Comparison History vs. Epic](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOMTgwaVVkZTJJT2M)
 
-While this is certainly not surprising for scholars, the interesting fact is that the machine did not need training in Latin literature or any prior annotations to detect this difference. That said, while we can use our knowledge of well-known texts to evaluate computational results, once evaluated the same results become interesting for less-well-studied texts, e.g the Latin panegyrics.
+While this is certainly not surprising for scholars, the interesting fact is that the machine did not need training in Latin literature or any prior annotations to detect this difference. That said, while we can use our knowledge of well-known texts to evaluate computational results, once evaluated, the same results become interesting for less-well-studied texts, e.g the Latin panegyrics.
 
 ![Comparison History vs. Panegyric](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOVE5wVHdZRTZMUGc)
 
@@ -68,7 +68,7 @@ _ _ _ _ _
 
 #### Version 0.2: Easy Kiwi
 
-I used Github and Zenodo to publish a the 0.2 release of ToPān. It has a DOI and is archived securely. I named it [Easy Kiwi](https://zenodo.org/record/400253) because its ability to fly is still fairly limited. You can cite it like this:
+I used Github and Zenodo to publish the 0.2 release of ToPān. It has a DOI and is archived securely. I named it [Easy Kiwi](https://zenodo.org/record/400253) because its ability to fly is still fairly limited. You can cite it like this:
 
 Thomas Köntges. (2017). ThomasK81/ToPan: EasyKiwi. Zenodo. http://doi.org/10.5281/zenodo.400253
 
@@ -78,9 +78,9 @@ _ _ _ _ _
 
 _ _ _ _ _
 
-#### Initial results topic-modelling 30 million words of Latin
+#### Initial results topic modelling 30 million words of Latin
 
-Paul Dilley and his team of Iowa University contacted me last year to work on topic modelling their huge corpus that has been built by trying to combine all openly available Latin literature on the web. A morphologoically normalised version was produced by Patrick Burns. I work with both data-sets. While we are currently working on publishing more serious research output here is a [TSNE](https://drive.google.com/file/d/0BzNW0LZy0RUON0ZNS2t6dVVOaGs/view?usp=sharing) of the corpus using LDA with k = 100.
+Paul Dilley and his team at the University of Iowa contacted me last year to work on topic modelling their huge corpus that has been built by trying to combine all openly available Latin literature on the web. A morphologoically normalised version was produced by Patrick Burns. I am working with both data-sets. While we are currently working on publishing more serious research output, here is a [TSNE](https://drive.google.com/file/d/0BzNW0LZy0RUON0ZNS2t6dVVOaGs/view?usp=sharing) of the corpus using LDA with k = 100.
 
 ![TSNE coloured by century](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOc3BjZS00dlA1X0U)
 
@@ -94,9 +94,9 @@ _ _ _ _ _
 
 _ _ _ _ _
 
-#### There might be only little work on ToPān this winter.
+#### There might be little work on ToPān this winter.
 
-Our new B.Sc. in Digital Humanities took off this winter. I will be teaching the mandatory module Introduction to DH and we have a lot more students than expected.
+Our new B.Sc. in Digital Humanities took off this winter. I will be teaching the mandatory module Introduction to DH and we have a lot more students than expected!
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">DH people: The new B.Sc. DH in Leipzig will have &gt;100 students enrolled. Could anyone point me to numbers from other unis? Thanks!</p>&mdash; Thomas Koentges (@ThomasKoentges) <a href="https://twitter.com/ThomasKoentges/status/783678040664670208">October 5, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
@@ -108,7 +108,7 @@ _ _ _ _ _
 
 #### Topic Modelling the Patrologia Graeca with David Mimno
 
-During this two day collaboration I certainly only hold the scarpel, did some stitching up, and watched, but I surely learned a lot. We used (messy) OCR of the multilingual Patrologia Graeca. I wrote a short script that separated Greek from Latin lines and from the critical apparatus. We developed some criteria for version selection and pushed the topic modelling to David's cluster. The results can be seen [here](https://mimno.infosci.cornell.edu/patgrec/volumes.html) and [here](https://mimno.infosci.cornell.edu/patgrec/).
+During this two-day collaboration I certainly had the chance to learn a lot. While the master performed the surgery, I only did some stitching up. We used (messy) OCR of the multilingual Patrologia Graeca. I wrote a short script that separated Greek from Latin lines and from the critical apparatus. We developed some criteria for version selection and pushed the topic modelling to David's cluster. The results can be seen [here](https://mimno.infosci.cornell.edu/patgrec/volumes.html) and [here](https://mimno.infosci.cornell.edu/patgrec/).
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/BabelAlexandria">@BabelAlexandria</a> Close! Latin translations of PG.</p>&mdash; David Mimno (@dmimno) <a href="https://twitter.com/dmimno/status/776453316247158784">September 15, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
@@ -141,13 +141,13 @@ I didn't name this alpha release; but if I were to name it, it should probably b
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I have a feeling my students will get to try <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> topic modelling tool in a couple of months… <a href="https://t.co/OpEjPbu4Xu">https://t.co/OpEjPbu4Xu</a> <a href="https://twitter.com/hashtag/dh2016?src=hash">#dh2016</a></p>&mdash; Aurélien Berra (@aurelberra) <a href="https://twitter.com/aurelberra/status/753500593809920000">July 14, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> work on GUI for multilingual topic modeling is deeply interesting. Did anyone catch the url? <a href="https://twitter.com/hashtag/A51?src=hash">#A51</a> <a href="https://twitter.com/hashtag/DH2016?src=hash">#DH2016</a></p>&mdash; Purdom Lindblad (@Purdom_L) <a href="https://twitter.com/Purdom_L/status/753499763153203204">July 14, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> work on GUI for multilingual topic modelling is deeply interesting. Did anyone catch the url? <a href="https://twitter.com/hashtag/A51?src=hash">#A51</a> <a href="https://twitter.com/hashtag/DH2016?src=hash">#DH2016</a></p>&mdash; Purdom Lindblad (@Purdom_L) <a href="https://twitter.com/Purdom_L/status/753499763153203204">July 14, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 _ _ _ _ _
 
 #### DH2016 Krakow: 82X is born (a few hours later renamed to 82XF)
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Looking forward to <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> this morning and seeing <a href="https://twitter.com/hashtag/82XF?src=hash">#82XF</a> support in his shiny topic modeling app! <a href="https://twitter.com/hashtag/dh2016?src=hash">#dh2016</a></p>&mdash; Neel Smith (@neelsmithhc) <a href="https://twitter.com/neelsmithhc/status/753480579555917824">July 14, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Looking forward to <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> this morning and seeing <a href="https://twitter.com/hashtag/82XF?src=hash">#82XF</a> support in his shiny topic modelling app! <a href="https://twitter.com/hashtag/dh2016?src=hash">#dh2016</a></p>&mdash; Neel Smith (@neelsmithhc) <a href="https://twitter.com/neelsmithhc/status/753480579555917824">July 14, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> proposes 82X for &quot;OHCO2 eXchange&quot;! Cleverly succinct.</p>&mdash; Neel Smith (@neelsmithhc) <a href="https://twitter.com/neelsmithhc/status/752447996051193856">July 11, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
@@ -161,7 +161,7 @@ _ _ _ _ _
 
 #### Topic Modelling Medieval Persian
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Working with <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> on topic modeling medieval Persian poetry today <a href="https://twitter.com/roshaninstitute">@roshaninstitute</a> <a href="https://twitter.com/PersDig_UMD">@PersDig_UMD</a>! <a href="https://twitter.com/hashtag/topicmodeling?src=hash">#topicmodeling</a> <a href="https://twitter.com/hashtag/PersoArabicDH?src=hash">#PersoArabicDH</a></p>&mdash; M.T.Millerم.ت.میلر (@M_T_Miller) <a href="https://twitter.com/M_T_Miller/status/705755399081873412">March 4, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Working with <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> on topic modelling medieval Persian poetry today <a href="https://twitter.com/roshaninstitute">@roshaninstitute</a> <a href="https://twitter.com/PersDig_UMD">@PersDig_UMD</a>! <a href="https://twitter.com/hashtag/topicmodelling?src=hash">#topicmodelling</a> <a href="https://twitter.com/hashtag/PersoArabicDH?src=hash">#PersoArabicDH</a></p>&mdash; M.T.Millerم.ت.میلر (@M_T_Miller) <a href="https://twitter.com/M_T_Miller/status/705755399081873412">March 4, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 _ _ _ _ _
 
