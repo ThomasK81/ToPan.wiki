@@ -116,7 +116,7 @@ _ _ _ _ _
 
 #### Holy Cross visit
 
-I [visited Holy Cross](http://classics.me.holycross.edu/2016/10/04/thomas-kontges-presents-on-petronian-puzzles-and-possibilities/) this week to give an old-fashioned talk on Petronius' *Satyrica*, but also to give an introduction to Topic Modelling in Neel Smith's distant reading class. I am looking forward to the students' application of ToPān.
+I [visited Holy Cross](http://classics.me.holycross.edu/2016/10/04/thomas-kontges-presents-on-petronian-puzzles-and-possibilities/) this week to give an old-fashioned talk on Petronius' *Satyrica*, but also to give an introduction to topic modelling in Neel Smith's distant reading class. I am looking forward to the students' application of ToPān.
 
 _ _ _ _ _
 
@@ -126,14 +126,14 @@ _ _ _ _ _
 
 #### Amphora publication
 
-The Melbourne Historical Journal invited me to write an article on the impact of [digital methods in Classics](https://www.academia.edu/26647479/Classical_text_and_the_digital_revolution) for their Amphora Issue. Now it is published:
+The Melbourne Historical Journal invited me to write an article on the impact of [digital methods in Classics](https://www.academia.edu/26647479/Classical_text_and_the_digital_revolution) for their Amphora Issue. Now it has been published:
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Bringing the <a href="https://twitter.com/hashtag/DigitalHumanities?src=hash">#DigitalHumanities</a> to the world of classical texts in our latest issue is <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> <a href="https://t.co/6oBoiRJ0JG">pic.twitter.com/6oBoiRJ0JG</a></p>&mdash; Amphora Issue (@AmphoraIssue) <a href="https://twitter.com/AmphoraIssue/status/757743842930012160">July 26, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 _ _ _ _ _
 
 #### DH2016 Krakow: ToPān v.0.1 launches
 
-I didn't name this alpha release; but if I were to name it, it should probably be called *Buggy Bastard*. Nevertheless I introduced people to the first version of ToPān at DH2016 Krakow and it was well received (selection of tweets):
+I didn't name this alpha release; but if I were to name it, it should probably be called *Buggy Bastard*. Nevertheless, I introduced people to the first version of ToPān at DH2016 Krakow and it was well received (selection of tweets):
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">ToPān (Topic-Modelling for everyone) by <a href="https://twitter.com/ThomasKoentges">@ThomasKoentges</a> <a href="https://twitter.com/hashtag/dh2016?src=hash">#dh2016</a><a href="https://t.co/vmpCYeZwcu">https://t.co/vmpCYeZwcu</a></p>&mdash; DH Group at FBK (@DH_FBK) <a href="https://twitter.com/DH_FBK/status/753499595016179712">July 14, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
