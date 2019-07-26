@@ -80,7 +80,7 @@ _ _ _ _ _
 
 #### Initial results topic modelling 30 million words of Latin
 
-Paul Dilley and his team at the University of Iowa contacted me last year to work on topic modelling their [huge corpus]() that has been built by trying to combine all openly available Latin literature on the web. A morphologoically normalised version was produced by Patrick Burns. I am working with both data-sets. While we are currently working on publishing more serious research output, here is a [TSNE](https://drive.google.com/file/d/0BzNW0LZy0RUON0ZNS2t6dVVOaGs/view?usp=sharing) of the corpus using LDA with k = 100.
+Paul Dilley and his team at the University of Iowa contacted me last year to work on topic modelling their [huge corpus](https://iowa-my.sharepoint.com/:x:/g/personal/pdilley_uiowa_edu/EdyBewGVpJRElF0z5hc1mXQBGABy80KbTYaa7TosZxHEQg?rtime=A-C_lxkR10g) that has been built by trying to combine all openly available Latin literature on the web. A morphologoically normalised version was produced by Patrick Burns. I am working with both data-sets. While we are currently working on publishing more serious research output, here is a [TSNE](https://drive.google.com/file/d/0BzNW0LZy0RUON0ZNS2t6dVVOaGs/view?usp=sharing) of the corpus using LDA with k = 100.
 
 ![TSNE coloured by century](http://drive.google.com/uc?export=view&id=0BzNW0LZy0RUOc3BjZS00dlA1X0U)
 
